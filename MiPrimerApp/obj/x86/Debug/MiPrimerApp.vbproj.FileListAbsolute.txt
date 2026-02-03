@@ -1,0 +1,27 @@
+C:\Users\Clases sábado\Documents\Visual Studio 2010\Projects\MiPrimerApp\MiPrimerApp\bin\Debug\MiPrimerApp.exe
+C:\Users\Clases sábado\Documents\Visual Studio 2010\Projects\MiPrimerApp\MiPrimerApp\bin\Debug\MiPrimerApp.pdb
+C:\Users\Clases sábado\Documents\Visual Studio 2010\Projects\MiPrimerApp\MiPrimerApp\bin\Debug\MiPrimerApp.xml
+C:\Users\Clases sábado\Documents\Visual Studio 2010\Projects\MiPrimerApp\MiPrimerApp\obj\x86\Debug\MiPrimerApp.Form1.resources
+C:\Users\Clases sábado\Documents\Visual Studio 2010\Projects\MiPrimerApp\MiPrimerApp\obj\x86\Debug\MiPrimerApp.Resources.resources
+C:\Users\Clases sábado\Documents\Visual Studio 2010\Projects\MiPrimerApp\MiPrimerApp\obj\x86\Debug\MiPrimerApp.vbproj.GenerateResource.Cache
+C:\Users\Clases sábado\Documents\Visual Studio 2010\Projects\MiPrimerApp\MiPrimerApp\obj\x86\Debug\MiPrimerApp.exe
+C:\Users\Clases sábado\Documents\Visual Studio 2010\Projects\MiPrimerApp\MiPrimerApp\obj\x86\Debug\MiPrimerApp.xml
+C:\Users\Clases sábado\Documents\Visual Studio 2010\Projects\MiPrimerApp\MiPrimerApp\obj\x86\Debug\MiPrimerApp.pdb
+C:\Users\jeffer\Desktop\MiPrimerApp\MiPrimerApp\MiPrimerApp\obj\x86\Debug\MiPrimerApp.exe
+C:\Users\jeffer\Desktop\MiPrimerApp\MiPrimerApp\MiPrimerApp\obj\x86\Debug\MiPrimerApp.xml
+C:\Users\jeffer\Desktop\MiPrimerApp\MiPrimerApp\MiPrimerApp\obj\x86\Debug\MiPrimerApp.pdb
+C:\Users\jeffer\Desktop\MiPrimerApp\MiPrimerApp\MiPrimerApp\bin\Debug\MiPrimerApp.exe
+C:\Users\jeffer\Desktop\MiPrimerApp\MiPrimerApp\MiPrimerApp\bin\Debug\MiPrimerApp.pdb
+C:\Users\jeffer\Desktop\MiPrimerApp\MiPrimerApp\MiPrimerApp\bin\Debug\MiPrimerApp.xml
+C:\Users\jeffer\Desktop\MiPrimerApp\MiPrimerApp\MiPrimerApp\obj\x86\Debug\MiPrimerApp.Form1.resources
+C:\Users\jeffer\Desktop\MiPrimerApp\MiPrimerApp\MiPrimerApp\obj\x86\Debug\MiPrimerApp.Resources.resources
+C:\Users\jeffer\Desktop\MiPrimerApp\MiPrimerApp\MiPrimerApp\obj\x86\Debug\MiPrimerApp.vbproj.GenerateResource.Cache
+C:\Users\jeffer\Desktop\Visual Basic apps\MiPrimerApp\MiPrimerApp\MiPrimerApp\obj\x86\Debug\MiPrimerApp.exe
+C:\Users\jeffer\Desktop\Visual Basic apps\MiPrimerApp\MiPrimerApp\MiPrimerApp\obj\x86\Debug\MiPrimerApp.xml
+C:\Users\jeffer\Desktop\Visual Basic apps\MiPrimerApp\MiPrimerApp\MiPrimerApp\obj\x86\Debug\MiPrimerApp.pdb
+C:\Users\jeffer\Desktop\Visual Basic apps\MiPrimerApp\MiPrimerApp\MiPrimerApp\bin\Debug\MiPrimerApp.exe
+C:\Users\jeffer\Desktop\Visual Basic apps\MiPrimerApp\MiPrimerApp\MiPrimerApp\bin\Debug\MiPrimerApp.pdb
+C:\Users\jeffer\Desktop\Visual Basic apps\MiPrimerApp\MiPrimerApp\MiPrimerApp\bin\Debug\MiPrimerApp.xml
+C:\Users\jeffer\Desktop\Visual Basic apps\MiPrimerApp\MiPrimerApp\MiPrimerApp\obj\x86\Debug\MiPrimerApp.Form1.resources
+C:\Users\jeffer\Desktop\Visual Basic apps\MiPrimerApp\MiPrimerApp\MiPrimerApp\obj\x86\Debug\MiPrimerApp.Resources.resources
+C:\Users\jeffer\Desktop\Visual Basic apps\MiPrimerApp\MiPrimerApp\MiPrimerApp\obj\x86\Debug\MiPrimerApp.vbproj.GenerateResource.Cache
